@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="PT-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+  <title>Login</title>
+</head>
+
+<body>
+  <div class="estrelas"></div>
+  <div class="Formulario">
+
+    <h1> Login </h1>
+    <form action="#">
+      <div class="caixa-fomulario">
+        <input type="text" placeholder="Usuário" required>
+        <!-- NOME DE USUARUI O REQUIRED FAZ QUE NAO VA PARA O PROXIMO SE A MESMA ESTIVER VAZIA -->
+        <i class="i class='bxr  bxs-user"></i> <!-- icone de usuario -->
+
+      </div>
+      <div class="caixa-fomulario">
+        <input type="password" placeholder="Senha" required>
+        <i class='bxr  bx-lock'></i> <!-- icone de cadeado -->
+
+      </div>
+      <div class="caixa-lembrar-esqueci">
+        <label><input type="checkbox" name="" id="">Lembrar</label>
+        <a href="/esqueceu.html">Esqueci minha Senha</a>
+      </div>
+
+      <button type="submit">Login</button>
+      <div id="registrar">
+        <p>Não tem Conta? <a href="/registrar.html">Registrar</a></p>
+      </div>
+
+  </div>
+
+</html>
